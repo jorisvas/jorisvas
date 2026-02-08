@@ -15,7 +15,7 @@
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=jorisvas&theme=transparent&no-frame=false&no-bg=true&margin-w=4)
 
-### ✍️ Random Dev Quote
+### ✍️ Bytes of Wisdomm
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ---
